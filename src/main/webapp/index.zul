@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <zk>
     <window title="ZK Hola Mundo" border="normal" width="400px">
-        <label value="Funciona correctamente"/>
+        <label value="Primer cambio"/>
     </window>
 </zk>
